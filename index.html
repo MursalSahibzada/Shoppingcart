@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1.0" />
+<title>Shopping Cart Simulation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Shopping Cart Simulation</h1>
+</header>
+<!--Search bar for product-->
+<div class="search-container">
+<input type="text" id="search" placeholder="Search products...">
+<button id="clearSearch">Clear Search</button>
+</div>
+<!--Success message for product that added in cart-->
+<div id="success-message" class="hidden"></div>
+<!--product list part-->
+<h2>Products</h2>
+<div id="product-list" ></div>
+<!--Cart part-->
+<h2>Your Cart</h2>
+<div id="cartList"></div>
+<h3>Total: <span id="totalPrice">$0.00</span></h3>
+<script src="app.js"></script>
+</body>
+</html>
